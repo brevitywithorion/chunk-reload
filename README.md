@@ -6,6 +6,10 @@ People already search for this: `ChunkLoadError: Loading chunk`.
 
 ## Install
 
+```sh
+npm install chunk-reload
+```
+
 ```ts
 import "chunk-reload/install"
 ```
