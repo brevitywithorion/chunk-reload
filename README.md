@@ -168,3 +168,5 @@ Coding agents should follow the same rules in [CONTRIBUTING.md](CONTRIBUTING.md)
 If you find this package useful, please star the repo on GitHub.
 
 See the [chunk-load error reference](docs/error-reference.md) for example messages, event paths and default matches.
+
+See the [CDN and web server caching guide](docs/cdn-caching.md) for recommended `Cache-Control` headers and SPA fallback snippets.
