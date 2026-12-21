@@ -116,6 +116,18 @@ One reload only covers a tab one deploy behind.
 - `installChunkReload()` returns an uninstall function that removes the three listeners so it can be cleanly detached or reinstalled
 - The matched message substrings are re-exported from the package root as read-only `CHUNK_LOAD_MESSAGES`
 
+To check an error yourself, for example in a custom error boundary or a logger, use `isChunkLoadFailure(error)` from the package root. It returns `true` when the error, or an error wrapped inside it, matches the chunk-load failures listed above, and it never reloads the page.
+
+```ts
+import { isChunkLoadFailure } from "chunk-reload"
+
+window.addEventListener("unhandledrejection", (event) => {
+  if (isChunkLoadFailure(event.reason)) {
+    console.warn("Chunk failed to load", event.reason)
+  }
+})
+```
+
 ## First session
 
 1. At the repo root, run `npm install`.
