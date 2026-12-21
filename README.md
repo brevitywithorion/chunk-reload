@@ -54,6 +54,20 @@ The code lives in the frontend bundle only. It is not a backend. You can set an 
 <meta name="deploy-id" content="2026-12-16.1" />
 ```
 
+Or set the global before importing `chunk-reload/install` (if both are present and non-blank, `<meta name="deploy-id">` takes precedence):
+
+```ts
+window.__CHUNK_RELOAD_DEPLOY_ID = "2026-12-16.1"
+```
+
+Before reloading, `chunk-reload` writes a JSON object with `{ previous, next }` (`string | null` values) to `sessionStorage` under `chunk-reload:deploy`:
+
+```ts
+const raw = sessionStorage.getItem("chunk-reload:deploy")
+// e.g. '{"previous":null,"next":"2026-12-16.1"}'
+const deploy = raw ? (JSON.parse(raw) as { previous: string | null; next: string | null }) : null
+```
+
 ## Start
 
 The listener is an afternoon. To run the demo:
