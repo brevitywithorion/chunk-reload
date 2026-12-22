@@ -306,3 +306,5 @@ See the [troubleshooting guide](docs/troubleshooting.md) for private browsing,
 Safari bfcache, and how to test recovery locally.
 
 See the [CDN and web server caching guide](docs/cdn-caching.md) for recommended `Cache-Control` headers and SPA fallback snippets.
+
+See the [bfcache, stale tabs, and Service Worker caches guide](docs/bfcache-and-service-workers.md) for why a single reload can still leave a tab on stale chunks and how to configure caching so it recovers.
