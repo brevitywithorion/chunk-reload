@@ -118,6 +118,8 @@ const stop = installVueRouterChunkReload(router)
 It shares the same one-reload guard and options as the global installer. Call
 `stop()` to remove the router handler. The adapter adds no runtime dependencies.
 
+See the [Vue Router guide](docs/vue.md) for lazy routes, cleanup and build plugins.
+
 See the [framework recipes](docs/framework-recipes.md) for Next.js, Vue 3, Nuxt, SvelteKit and Angular.
 
 ### React helpers
@@ -158,6 +160,8 @@ Props:
 - `storageKey`: use another `sessionStorage` key for the one-reload guard. The default is `chunk-reload:once`.
 
 While a reload is starting, the boundary renders nothing.
+
+See the [React guide](docs/react.md) for Strict Mode, lazy route recovery and deploy IDs.
 
 Common error messages this handles:
 - `TypeError: Failed to fetch dynamically imported module`
@@ -306,5 +310,7 @@ See the [troubleshooting guide](docs/troubleshooting.md) for private browsing,
 Safari bfcache, and how to test recovery locally.
 
 See the [CDN and web server caching guide](docs/cdn-caching.md) for recommended `Cache-Control` headers and SPA fallback snippets.
+
+See the [error monitoring guide](docs/error-monitoring.md) for logging recovered chunk errors with your own logger.
 
 See the [bfcache, stale tabs, and Service Worker caches guide](docs/bfcache-and-service-workers.md) for why a single reload can still leave a tab on stale chunks and how to configure caching so it recovers.
